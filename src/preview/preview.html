@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work Item Tree Visualization - Preview</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: "Segoe UI", "-apple-system", BlinkMacSystemFont, Roboto, "Helvetica Neue", sans-serif;
+            background-color: #f0f0f0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .controls {
+            margin-bottom: 20px;
+            padding: 10px;
+            background: white;
+            border-radius: 4px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        #tree-visualization {
+            flex: 1;
+            background: white;
+            border-radius: 4px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            position: relative;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="controls">
+        <h3>Local Preview</h3>
+        <div style="display: flex; gap: 10px; align-items: center;">
+            <label><input type="checkbox" id="horizontal-mode"> Horizontal</label>
+            <label><input type="checkbox" id="highlight-mode"> Highlight Non-Closed</label>
+        </div>
+        <div style="display: flex; gap: 10px; align-items: center;">
+            <label>Bg Color: <input type="color" id="bg-color" value="#ffffff"></label>
+            <input type="text" id="display-fields" placeholder="Fields (comma sep)"
+                value="System.State, System.AssignedTo" style="width: 200px;">
+        </div>
+        <button id="reload-btn">Reload</button>
+    </div>
+    <div id="tree-visualization"></div>
+</body>
+
+</html>

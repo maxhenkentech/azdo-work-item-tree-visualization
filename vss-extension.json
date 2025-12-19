@@ -1,0 +1,117 @@
+{
+  "manifestVersion": 1,
+  "id": "work-item-tree-visualization",
+  "publisher": "HenkenTech",
+  "version": "2.0.14",
+  "name": "Work Item Tree Visualization",
+  "description": "Interactive tree visualization of work item hierarchies for Azure DevOps dashboards",
+  "public": false,
+  "categories": [
+    "Azure Boards"
+  ],
+  "targets": [
+    {
+      "id": "Microsoft.VisualStudio.Services"
+    }
+  ],
+  "scopes": [
+    "vso.work"
+  ],
+  "icons": {
+    "default": "img/logo.png"
+  },
+  "contributions": [
+    {
+      "id": "work-item-tree-widget",
+      "type": "ms.vss-dashboards-web.widget",
+      "targets": [
+        "ms.vss-dashboards-web.widget-catalog",
+        "HenkenTech.work-item-tree-visualization.work-item-tree-configuration"
+      ],
+      "properties": {
+        "name": "Work Item Tree",
+        "description": "Visualize work item hierarchies in an interactive tree",
+        "catalogIconUrl": "img/icon.png",
+        "previewImageUrl": "img/logo.png",
+        "uri": "dist/widget.html",
+        "isNameConfigurable": true,
+        "configurationContributionId": "HenkenTech.work-item-tree-visualization.work-item-tree-configuration",
+        "supportedSizes": [
+          {
+            "rowSpan": 2,
+            "columnSpan": 3
+          },
+          {
+            "rowSpan": 2,
+            "columnSpan": 4
+          },
+          {
+            "rowSpan": 3,
+            "columnSpan": 4
+          },
+          {
+            "rowSpan": 3,
+            "columnSpan": 3
+          },
+          {
+            "rowSpan": 4,
+            "columnSpan": 4
+          },
+          {
+            "rowSpan": 4,
+            "columnSpan": 5
+          },
+          {
+            "rowSpan": 4,
+            "columnSpan": 6
+          },
+          {
+            "rowSpan": 5,
+            "columnSpan": 6
+          },
+          {
+            "rowSpan": 6,
+            "columnSpan": 6
+          },
+          {
+            "rowSpan": 6,
+            "columnSpan": 8
+          },
+          {
+            "rowSpan": 6,
+            "columnSpan": 10
+          }
+        ],
+        "supportedScopes": [
+          "project_team"
+        ]
+      }
+    },
+    {
+      "id": "work-item-tree-configuration",
+      "type": "ms.vss-dashboards-web.widget-configuration",
+      "targets": [
+        "ms.vss-dashboards-web.widget-configuration"
+      ],
+      "properties": {
+        "name": "Work Item Tree Configuration",
+        "description": "Configuration panel for Work Item Tree widget",
+        "uri": "dist/configuration.html"
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "dist",
+      "addressable": true
+    },
+    {
+      "path": "sdk",
+      "addressable": true
+    },
+    {
+      "path": "img",
+      "addressable": true
+    }
+  ]
+}

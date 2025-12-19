@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work Item Tree Configuration</title>
+  <script src="sdk/VSS.SDK.min.js"></script>
+</head>
+
+<body>
+  <div class="config-container">
+    <!-- Basic Settings -->
+    <h3 class="config-group-heading">Basic Settings</h3>
+
+    <div class="config-section">
+      <label for="work-item-id" class="config-label">Root Work Item ID:
+        <span class="config-hint">Enter the ID of the parent work item</span>
+      </label>
+      <input type="number" id="work-item-id" class="config-input" min="1" placeholder="e.g., 12345">
+      <p class="config-description">
+        The tree will display this work item and all its children up to the specified depth.
+      </p>
+    </div>
+
+    <div class="config-section">
+      <label for="max-depth" class="config-label">
+        Maximum Depth:
+      </label>
+      <div class="depth-control">
+        <input type="number" id="max-depth" class="config-input" min="1" max="5" value="3">
+        <span class="depth-label">levels</span>
+      </div>
+      <p class="config-description">
+        Number of hierarchy levels to display (1-5). Higher values show more relationships but may slow performance.
+      </p>
+    </div>
+
+    <!-- Filtering -->
+    <h3 class="config-group-heading">Filtering</h3>
+
+    <div class="config-section">
+      <label for="work-item-types" class="config-label">
+        Work Item Types:
+        <span class="config-hint">Optional: select one or more types to include (empty = all)</span>
+      </label>
+      <select id="work-item-types" class="config-select" multiple size="8"></select>
+      <p class="config-description">
+        If you select types, only those types will be displayed in the tree.
+      </p>
+    </div>
+
+    <!-- Layout & Appearance -->
+    <h3 class="config-group-heading">Layout & Appearance</h3>
+
+    <div class="config-section">
+      <label for="tree-orientation" class="config-label">
+        Tree Layout:
+        <span class="config-hint">Direction of the tree hierarchy</span>
+      </label>
+      <select id="tree-orientation" class="config-select">
+        <option value="vertical" selected>Vertical (top to bottom)</option>
+        <option value="horizontal">Horizontal (left to right)</option>
+      </select>
+      <p class="config-description">
+        Vertical layout shows parent at top with children below. Horizontal shows parent on left with children to the
+        right.
+      </p>
+    </div>
+
+    <div class="config-section">
+      <label for="canvas-background-color" class="config-label">
+        Canvas Background Color:
+        <span class="config-hint">Choose a background color for the visualization canvas</span>
+      </label>
+      <input type="color" id="canvas-background-color" class="config-input" value="#ffffff">
+      <p class="config-description">
+        The background color of the tree visualization area. Default is white.
+      </p>
+    </div>
+
+    <!-- Node Content -->
+    <h3 class="config-group-heading">Node Content</h3>
+
+    <div class="config-section">
+      <label for="node-display-fields" class="config-label">
+        Display Fields:
+        <span class="config-hint">Select up to 3 fields to display in each node (optional)</span>
+      </label>
+      <select id="node-display-fields" class="config-select" multiple size="6"></select>
+      <p class="config-description">
+        These fields will be shown directly on each node card. Default: State and Assigned To.
+      </p>
+    </div>
+
+    <!-- Tooltip Settings -->
+    <h3 class="config-group-heading">Tooltip Settings</h3>
+
+    <div class="config-section">
+      <label for="callout-fields" class="config-label">
+        Callout Fields:
+        <span class="config-hint">Select up to 5 fields to display on hover (optional)</span>
+      </label>
+      <select id="callout-fields" class="config-select" multiple size="6"></select>
+      <p class="config-description">
+        These fields will appear in a tooltip when hovering over a work item node for 1+ seconds.
+      </p>
+    </div>
+
+    <!-- Visual Highlights -->
+    <h3 class="config-group-heading">Visual Highlights</h3>
+
+    <div class="config-section">
+      <div class="checkbox-container">
+        <input type="checkbox" id="highlight-non-closed" class="config-checkbox">
+        <label for="highlight-non-closed" class="config-label-inline">
+          Highlight non-closed items with dashed styles
+        </label>
+      </div>
+      <p class="config-description">
+        Items not in Closed/Done/Resolved/Removed/Completed states will be displayed with dashed borders and
+        connections.
+      </p>
+    </div>
+
+    <div id="loading" class="loading-indicator" style="display: none;">
+      <div class="spinner"></div>
+      <p>Loading configuration...</p>
+    </div>
+
+    <div id="error" class="error-message" style="display: none;">
+      <p id="error-text"></p>
+    </div>
+  </div>
+</body>
+
+</html>

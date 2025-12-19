@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work Item Tree Widget</title>
+  <script src="sdk/VSS.SDK.min.js"></script>
+</head>
+<body>
+  <div class="widget-container">
+    <div id="loading" class="loading-indicator">
+      <div class="spinner"></div>
+      <p>Loading work items...</p>
+    </div>
+    <div id="error" class="error-message" style="display: none;">
+      <span class="error-icon">⚠️</span>
+      <p id="error-text"></p>
+    </div>
+    <div id="tree-visualization" class="tree-viz"></div>
+  </div>
+</body>
+</html>
