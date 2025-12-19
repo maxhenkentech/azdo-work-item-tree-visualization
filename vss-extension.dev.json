@@ -18,7 +18,7 @@
     "vso.work"
   ],
   "icons": {
-    "default": "img/logo.png"
+    "default": "public/img/logo.png"
   },
   "contributions": [
     {
@@ -30,8 +30,8 @@
       "properties": {
         "name": "Work Item Tree (DEV)",
         "description": "Visualize work item hierarchies in an interactive tree",
-        "catalogIconUrl": "img/icon.png",
-        "previewImageUrl": "img/logo.png",
+        "catalogIconUrl": "public/img/icon.png",
+        "previewImageUrl": "public/img/logo.png",
         "uri": "https://localhost:3000/widget.html",
         "isNameConfigurable": true,
         "configurationContributionId": "HenkenTech.work-item-tree-visualization-dev.work-item-tree-configuration",
@@ -81,7 +81,7 @@
   ],
   "files": [
     {
-      "path": "img",
+      "path": "public/img",
       "addressable": true
     }
   ]

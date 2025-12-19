@@ -56,8 +56,8 @@ module.exports = (env, argv) => {
       }),
       new CopyWebpackPlugin({
         patterns: [
-          { from: 'sdk', to: 'sdk' },
-          { from: 'img', to: 'img', noErrorOnMissing: true }
+          { from: 'public/sdk', to: 'sdk' },
+          { from: 'public/img', to: 'img', noErrorOnMissing: true }
         ]
       })
     ],

@@ -7,15 +7,15 @@ An interactive Azure DevOps dashboard widget that visualizes work item hierarchi
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
 
-<img src="img/logo.png" alt="Work Item Tree Visualization Logo" width="128">
+<img src="public/img/logo.png" alt="Work Item Tree Visualization Logo" width="128">
 
 ## 📸 Visual Previews
 
 ### Vertical Layout (Top-to-Bottom)
-![Vertical Layout Preview](screenshots/egVertical.png)
+![Vertical Layout Preview](docs/screenshots/egVertical.png)
 
 ### Horizontal Layout (Left-to-Right)
-![Horizontal Layout Preview](screenshots/egHorizontal.png)
+![Horizontal Layout Preview](docs/screenshots/egHorizontal.png)
 
 ## ⚠️ Disclaimer
 
